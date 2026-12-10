@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evelyn Vareiro | Desenvolvedora Web e Front-end</title>
+  <meta name="description" content="Portfólio de Evelyn Vareiro, desenvolvedora web em formação. Conheça seus projetos, tecnologias, trajetória e experiências com desenvolvimento de interfaces e sistemas web.">
+  <meta name="theme-color" content="#07110C">
+  <link rel="canonical" href="https://dev-vevelyn.preview.emergentagent.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Vevelyn | Desenvolvedora Web e Front-end">
+  <meta property="og:description" content="Portfólio de Vevelyn, desenvolvedora web em formação. Projetos, tecnologias, trajetória e contato.">
+  <meta property="og:url" content="/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307110C'/%3E%3Ctext x='32' y='44' font-family='Arial Black, sans-serif' font-size='36' font-weight='900' fill='%2322C55E' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Evelyn Vareiro",
+    "jobTitle": "Desenvolvedora Web em formação",
+    "description": "Desenvolvedora front-end e estudante de Desenvolvimento de Sistemas.",
+    "knowsAbout": ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "Tailwind CSS"]
+  }
+  </script>
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <noscript>Ative o JavaScript para visualizar este portfólio.</noscript>
+  <div id="root">
+    <div class="App bg-base text-ink min-h-screen">
+      <a href="#conteudo" data-testid="skip-to-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-4 focus:py-2 focus:bg-brand focus:text-base focus:rounded-lg focus:font-semibold">Pular para o conteúdo</a>
+      <header data-testid="site-header" class="fixed top-0 inset-x-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-300 backdrop-blur-xl bg-base/60 border-b border-line">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 flex items-center justify-between transition-[height] duration-300 h-14">
+          <button data-testid="logo-button" class="font-sora font-bold text-lg tracking-tight text-ink" aria-label="Voltar ao início">
+            Evelyn Vareiro<span class="text-lime">.</span>
+          </button>
+          <nav class="hidden md:flex items-center gap-1" aria-label="Navegação principal">
+            <button data-testid="nav-inicio" class="relative px-3 py-2 text-sm transition-colors duration-200 text-mute hover:text-ink">
+              Início
+            </button>
+            <button data-testid="nav-sobre" class="relative px-3 py-2 text-sm transition-colors duration-200 text-mute hover:text-ink">
+              Sobre
+            </button>
+            <button data-testid="nav-tecnologias" class="relative px-3 py-2 text-sm transition-colors duration-200 text-mute hover:text-ink">
+              Tecnologias
+            </button>
+            <button data-testid="nav-projetos" class="relative px-3 py-2 text-sm transition-colors duration-200 text-ink">
+              Projetos<span class="absolute left-3 right-3 -bottom-0.5 h-0.5 rounded-full bg-brand" style="transform: none; transform-origin: 50% 50% 0px;"></span>
+            </button>
+            <button data-testid="nav-trajetoria" class="relative px-3 py-2 text-sm transition-colors duration-200 text-mute hover:text-ink">
+              Trajetória
+            </button>
+            <button data-testid="nav-contato" class="relative px-3 py-2 text-sm transition-colors duration-200 text-mute hover:text-ink">
+              Contato
+            </button>
+          </nav>
+          <div class="flex items-center gap-2">
+            <button data-testid="theme-toggle-button" aria-label="Ativar tema claro" class="p-2.5 rounded-full border border-line text-mute hover:text-brand-2 hover:border-brand/40 transition-colors duration-200">
+              <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+            </button>
+            <button data-testid="resume-button" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand text-base font-semibold text-sm hover:bg-brand-2 transition-colors duration-200">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>Ver currículo
+            </button>
+            <button data-testid="mobile-menu-button" aria-label="Abrir menu" aria-expanded="false" class="md:hidden p-2.5 rounded-full border border-line text-ink">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main id="conteudo">
+        <section id="inicio" data-testid="hero-section" class="relative min-h-screen flex items-center overflow-hidden grain" style="--mx: 70%; --my: 30%;">
+          <div class="absolute inset-0 hero-glow pointer-events-none" aria-hidden="true">
+          </div>
+          <div class="absolute -top-32 -right-32 w-[480px] h-[480px] rounded-full pointer-events-none" aria-hidden="true" style="background: radial-gradient(circle, var(--glow), transparent 70%);">
+          </div>
+          <div class="relative max-w-6xl mx-auto px-5 md:px-8 pt-32 pb-24 grid lg:grid-cols-12 gap-14 lg:gap-10 items-center w-full">
+            <div class="lg:col-span-7" style="opacity: 1;">
+              <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-line bg-surface/70 mb-8" data-testid="hero-tag" style="opacity: 1; transform: none;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles text-lime" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg><span class="font-mono text-xs tracking-wider text-mute">Desenvolvedora Web • Front-end • Sistemas Web</span>
+              </div>
+              <h1 class="font-sora font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.06] tracking-tight text-ink">
+                <span class="block overflow-hidden pb-1"><span class="block" style="transform: none;">Construo experiências</span></span><span class="block overflow-hidden pb-1"><span class="block" style="transform: none;">digitais funcionais,</span></span><span class="block overflow-hidden pb-1"><span class="block" style="transform: none;">responsivas e cheias</span></span><span class="block overflow-hidden pb-1"><span class="block" style="transform: none;"><span class="text-gradient-green">de propósito.</span></span></span>
+              </h1>
+              <p class="mt-7 max-w-xl text-base md:text-lg text-mute leading-relaxed" data-testid="hero-intro" style="opacity: 1; transform: none;">
+                Sou Evelyn Vareiro, estudante de Desenvolvimento de Sistemas e desenvolvedora web em formação. Crio interfaces modernas, responsivas e organizadas, buscando unir uma boa experiência visual com funcionalidades que resolvem problemas reais.
+              </p>
+              <div class="mt-6 inline-flex items-center gap-2.5" data-testid="hero-availability" style="opacity: 1; transform: none;">
+                <span class="relative flex h-2.5 w-2.5"><span class="absolute inline-flex h-full w-full rounded-full bg-brand animate-pulse-dot"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-brand"></span></span><span class="text-sm text-brand-3">Disponível para oportunidades de estágio e projetos</span>
+              </div>
+              <div class="mt-9 flex flex-col sm:flex-row gap-3.5" style="opacity: 1; transform: none;">
+                <button data-testid="hero-projects-cta" class="group inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-brand text-base font-semibold hover:bg-brand-2 transition-colors duration-200">
+                  Conhecer meus projetos<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+                <button data-testid="hero-contact-cta" class="group inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full border border-line text-ink font-semibold hover:border-brand/50 hover:text-brand-2 transition-colors duration-200">
+                  Entrar em contato<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="mt-8 flex flex-wrap items-center gap-2" style="opacity: 1;">
+                <button data-testid="hero-github-link" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-sm text-mute hover:text-brand-2 border border-transparent hover:border-line transition-colors duration-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> GitHub
+                </button>
+                <button data-testid="hero-linkedin-link" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-sm text-mute hover:text-brand-2 border border-transparent hover:border-line transition-colors duration-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg> LinkedIn
+                </button>
+                <button data-testid="hero-resume-link" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-sm text-mute hover:text-brand-2 border border-transparent hover:border-line transition-colors duration-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> Currículo
+                </button>
+                <button data-testid="hero-copy-email" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-sm text-mute hover:text-brand-2 border border-transparent hover:border-line transition-colors duration-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg> Copiar e-mail
+                </button>
+              </div>
+            </div>
+            <div class="lg:col-span-5 relative" data-testid="hero-visual">
+              <div class="relative max-w-sm mx-auto lg:ml-auto" style="opacity: 1; transform: none;">
+                <div class="absolute -inset-3 rounded-[2rem] border border-brand/25 rotate-3 pointer-events-none" aria-hidden="true">
+                </div>
+                <div class="absolute -inset-3 rounded-[2rem] border border-line -rotate-2 pointer-events-none" aria-hidden="true">
+                </div>
+                <div class="group relative rounded-[1.75rem] overflow-hidden border border-line bg-surface transition-[border-color,box-shadow] duration-300 hover:border-brand/50 hover:shadow-[0_0_50px_-12px_var(--glow)]">
+                  <img alt="Textura abstrata em tons de verde usada como elemento visual do portfólio" class="w-full aspect-[4/5] object-cover opacity-90" loading="eager" fetchpriority="high" src="assets/images/foto-evelyn.JPEG">
+                  <div class="absolute inset-0 bg-gradient-to-t from-base/85 via-transparent to-transparent" aria-hidden="true">
+                  </div>
+                  <div class="absolute top-4 left-4 z-10 inline-flex items-center gap-2.5 rounded-full border border-line bg-base/70 px-2.5 py-1.5 text-sm backdrop-blur">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin text-brand-2 shrink-0" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg><span class="font-mono text-xs text-brand-3">Cruzeiro, SP</span>
+                  </div>
+                </div>
+                <div class="absolute -left-6 sm:-left-10 top-8 flex flex-col gap-2.5">
+                  <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-elev border border-line text-brand-3 shadow-lg cursor-default" style="opacity: 1; transform: none;">JavaScript</span><span class="font-mono text-xs px-3 py-1.5 rounded-full bg-elev border border-line text-brand-3 shadow-lg cursor-default" style="opacity: 1; transform: none;">Tailwind CSS</span><span class="font-mono text-xs px-3 py-1.5 rounded-full bg-elev border border-line text-brand-3 shadow-lg cursor-default" style="opacity: 1; transform: none;">PHP</span><span class="font-mono text-xs px-3 py-1.5 rounded-full bg-elev border border-line text-brand-3 shadow-lg cursor-default" style="opacity: 1; transform: none;">MySQL</span>
+                </div>
+                <div class="absolute -bottom-8 -right-2 sm:-right-8 w-60 rounded-xl bg-elev/95 backdrop-blur border border-line p-4 shadow-2xl" data-testid="hero-code-card" style="opacity: 1; transform: none;">
+                  <div class="flex gap-1.5 mb-3" aria-hidden="true">
+                    <span class="w-2.5 h-2.5 rounded-full bg-line"></span><span class="w-2.5 h-2.5 rounded-full bg-line"></span><span class="w-2.5 h-2.5 rounded-full bg-brand/60"></span>
+                  </div>
+                  <pre class="font-mono text-[11px] leading-relaxed text-mute overflow-x-auto"><code><span class="text-brand-2">const</span> developer = <span>{</span><span>
+</span><span>  </span>name: <span class="text-lime">"Evelyn Vareiro"</span>,<span>
+</span><span>  </span>focus: [<span class="text-lime">"Front-end"</span>, <span class="text-lime">"Web"</span>, <span class="text-lime">"UI"</span>],<span>
+</span><span>  </span>status: <span class="text-lime">"Sempre aprendendo"</span><span>
+</span><span>}</span></code></pre>
+                </div>
+                <span class="absolute -top-5 -right-3 sm:-right-6 font-mono text-[11px] px-3 py-1.5 rounded-full bg-brand text-base font-semibold shadow-lg" style="opacity: 1;">Front-end • Sistemas Web</span>
+              </div>
+            </div>
+          </div>
+          <button data-testid="hero-scroll-indicator" aria-label="Rolar para a próxima seção" class="absolute bottom-7 left-1/2 -translate-x-1/2 text-mute hover:text-brand-2 transition-colors" style="opacity: 1;">
+            <span class="block" style="transform: translateY(6.40771px);"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></span>
+          </button>
+        </section>
+        <div class="border-y border-line bg-base2/60" data-testid="quick-facts">
+          <div class="max-w-6xl mx-auto px-5 md:px-8 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="" style="opacity: 1; transform: none;">
+              <div class="flex items-center gap-3.5" data-testid="quick-fact-0">
+                <span class="p-2.5 rounded-xl bg-elev border border-line text-brand-2 shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor-smartphone" aria-hidden="true"><path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8"></path><path d="M10 19v-3.96 3.15"></path><path d="M7 19h5"></path><rect width="6" height="10" x="16" y="12" rx="2"></rect></svg></span><span class="text-sm font-medium text-ink">Foco em interfaces responsivas</span>
+              </div>
+            </div>
+            <div class="" style="opacity: 1; transform: none;">
+              <div class="flex items-center gap-3.5" data-testid="quick-fact-1">
+                <span class="p-2.5 rounded-xl bg-elev border border-line text-brand-2 shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-git2 lucide-folder-git-2" aria-hidden="true"><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"></path><circle cx="13" cy="12" r="2"></circle><path d="M18 19c-2.8 0-5-2.2-5-5v8"></path><circle cx="20" cy="19" r="2"></circle></svg></span><span class="text-sm font-medium text-ink">Projetos acadêmicos e reais</span>
+              </div>
+            </div>
+            <div class="" style="opacity: 1; transform: none;">
+              <div class="flex items-center gap-3.5" data-testid="quick-fact-2">
+                <span class="p-2.5 rounded-xl bg-elev border border-line text-brand-2 shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-blocks" aria-hidden="true"><rect width="7" height="7" x="14" y="3" rx="1"></rect><path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"></path></svg></span><span class="text-sm font-medium text-ink">Código organizado e reutilizável</span>
+              </div>
+            </div>
+            <div class="" style="opacity: 1; transform: none;">
+              <div class="flex items-center gap-3.5" data-testid="quick-fact-3">
+                <span class="p-2.5 rounded-xl bg-elev border border-line text-brand-2 shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up" aria-hidden="true"><path d="M16 7h6v6"></path><path d="m22 7-8.5 8.5-5-5L2 17"></path></svg></span><span class="text-sm font-medium text-ink">Aprendizado contínuo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section id="sobre" class="py-24 md:py-32" data-testid="about-section">
+          <div class="max-w-6xl mx-auto px-5 md:px-8">
+            <div class="mb-12 md:mb-16 max-w-3xl" data-testid="about-heading">
+              <div class="" style="opacity: 1; transform: none;">
+                <div class="flex items-baseline gap-4 mb-5">
+                  <span class="font-mono text-sm text-brand-2 tracking-widest">01</span><span class="h-px flex-1 max-w-16 bg-line" aria-hidden="true"></span><span class="font-mono text-xs uppercase tracking-[0.25em] text-mute">Sobre mim</span>
+                </div>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <h2 class="font-sora font-bold text-3xl sm:text-4xl lg:text-5xl leading-[1.1] tracking-tight text-ink">
+                  Mais do que código
+                </h2>
+              </div>
+            </div>
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-16">
+              <div class="lg:col-span-6 space-y-5">
+                <div class="" style="opacity: 1; transform: none;">
+                  <p class="text-base md:text-lg text-mute leading-relaxed">
+                    Sou estudante do Ensino Médio integrado ao curso técnico em Desenvolvimento de Sistemas. Durante minha formação, venho transformando o que aprendo em projetos práticos, desenvolvendo desde landing pages responsivas até sistemas com autenticação, banco de dados e diferentes perfis de usuário.
+                  </p>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <p class="text-base md:text-lg text-mute leading-relaxed">
+                    Tenho interesse especial por desenvolvimento front-end, organização de interfaces e experiência do usuário. Gosto de compreender o problema, planejar a estrutura e construir soluções que sejam bonitas, intuitivas e realmente funcionais.
+                  </p>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <p class="text-base md:text-lg text-mute leading-relaxed">
+                    Atualmente, continuo aprimorando meus conhecimentos em JavaScript, PHP, bancos de dados e tecnologias modernas do ecossistema front-end.
+                  </p>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <button data-testid="about-journey-button" class="group mt-4 inline-flex items-center gap-2.5 text-brand-2 font-semibold hover:text-brand-3 transition-colors duration-200">
+                    Conhecer minha trajetória<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                  </button>
+                </div>
+              </div>
+              <div class="lg:col-span-6 grid sm:grid-cols-2 gap-4">
+                <div class="" style="opacity: 1; transform: none;">
+                  <div data-testid="trait-card-0" class="group h-full p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                    <span class="inline-flex p-2.5 rounded-xl bg-elev border border-line text-brand-2 transition-transform duration-300 group-hover:scale-110"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-eye" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="1"></circle><path d="M18.944 12.33a1 1 0 0 0 0-.66 7.5 7.5 0 0 0-13.888 0 1 1 0 0 0 0 .66 7.5 7.5 0 0 0 13.888 0"></path></svg></span>
+                    <h3 class="mt-4 font-sora font-semibold text-ink">
+                      Atenção aos detalhes
+                    </h3>
+                    <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                      Cada espaçamento, estado e interação importa.
+                    </p>
+                  </div>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <div data-testid="trait-card-1" class="group h-full p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                    <span class="inline-flex p-2.5 rounded-xl bg-elev border border-line text-brand-2 transition-transform duration-300 group-hover:scale-110"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-kanban" aria-hidden="true"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"></path><path d="M8 10v4"></path><path d="M12 10v2"></path><path d="M16 10v6"></path></svg></span>
+                    <h3 class="mt-4 font-sora font-semibold text-ink">
+                      Organização
+                    </h3>
+                    <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                      Estrutura clara no código e nas interfaces.
+                    </p>
+                  </div>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <div data-testid="trait-card-2" class="group h-full p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                    <span class="inline-flex p-2.5 rounded-xl bg-elev border border-line text-brand-2 transition-transform duration-300 group-hover:scale-110"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-puzzle" aria-hidden="true"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"></path></svg></span>
+                    <h3 class="mt-4 font-sora font-semibold text-ink">
+                      Resolução de problemas
+                    </h3>
+                    <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                      Entender o problema antes de escrever código.
+                    </p>
+                  </div>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <div data-testid="trait-card-3" class="group h-full p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                    <span class="inline-flex p-2.5 rounded-xl bg-elev border border-line text-brand-2 transition-transform duration-300 group-hover:scale-110"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg></span>
+                    <h3 class="mt-4 font-sora font-semibold text-ink">
+                      Responsividade
+                    </h3>
+                    <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                      Experiências que funcionam em qualquer tela.
+                    </p>
+                  </div>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <div data-testid="trait-card-4" class="group h-full p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                    <span class="inline-flex p-2.5 rounded-xl bg-elev border border-line text-brand-2 transition-transform duration-300 group-hover:scale-110"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up" aria-hidden="true"><path d="M16 7h6v6"></path><path d="m22 7-8.5 8.5-5-5L2 17"></path></svg></span>
+                    <h3 class="mt-4 font-sora font-semibold text-ink">
+                      Aprendizado contínuo
+                    </h3>
+                    <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                      Sempre estudando algo novo do ecossistema.
+                    </p>
+                  </div>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <div data-testid="trait-card-5" class="group h-full p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                    <span class="inline-flex p-2.5 rounded-xl bg-elev border border-line text-brand-2 transition-transform duration-300 group-hover:scale-110"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg></span>
+                    <h3 class="mt-4 font-sora font-semibold text-ink">
+                      Trabalho em equipe
+                    </h3>
+                    <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                      Projetos construídos em colaboração, como o TCC.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="tecnologias" class="py-24 md:py-32 bg-base2/40 border-y border-line" data-testid="tech-section">
+          <div class="max-w-6xl mx-auto px-5 md:px-8">
+            <div class="mb-12 md:mb-16 max-w-3xl" data-testid="tech-heading">
+              <div class="" style="opacity: 1; transform: none;">
+                <div class="flex items-baseline gap-4 mb-5">
+                  <span class="font-mono text-sm text-brand-2 tracking-widest">02</span><span class="h-px flex-1 max-w-16 bg-line" aria-hidden="true"></span><span class="font-mono text-xs uppercase tracking-[0.25em] text-mute">Tecnologias</span>
+                </div>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <h2 class="font-sora font-bold text-3xl sm:text-4xl lg:text-5xl leading-[1.1] tracking-tight text-ink">
+                  Tecnologias que fazem parte da minha jornada
+                </h2>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <p class="mt-5 text-base md:text-lg text-mute leading-relaxed">
+                  Ferramentas que já utilizo em projetos e conhecimentos que continuo desenvolvendo.
+                </p>
+              </div>
+            </div>
+            <div class="" style="opacity: 1; transform: none;">
+              <div class="flex flex-wrap gap-2 mb-10" role="tablist" aria-label="Categorias de tecnologias">
+                <button role="tab" aria-selected="true" data-testid="tech-tab-frontend" class="relative inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium transition-colors duration-200 text-base">
+                  <span class="absolute inset-0 rounded-full bg-brand" style="transform: none; transform-origin: 50% 50% 0px; opacity: 1;"></span><span class="relative flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panels-top-left" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>Front-end</span>
+                </button>
+                <button role="tab" aria-selected="false" data-testid="tech-tab-backend" class="relative inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium transition-colors duration-200 text-mute hover:text-ink border border-line">
+                  <span class="relative flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg>Back-end e dados</span>
+                </button>
+                <button role="tab" aria-selected="false" data-testid="tech-tab-ferramentas" class="relative inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium transition-colors duration-200 text-mute hover:text-ink border border-line">
+                  <span class="relative flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wrench" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>Ferramentas</span>
+                </button>
+                <button role="tab" aria-selected="false" data-testid="tech-tab-aprendizado" class="relative inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium transition-colors duration-200 text-mute hover:text-ink border border-line">
+                  <span class="relative flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout" aria-hidden="true"><path d="M7 20h10"></path><path d="M10 20c5.5-2.5.8-6.4 3-10"></path><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path></svg>Em aprendizado</span>
+                </button>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" data-testid="tech-grid-frontend" style="opacity: 1; transform: none;">
+              <div tabindex="0" title="Estrutura semântica e acessível das páginas." data-testid="tech-chip-html5" class="group p-5 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40 focus-visible:border-brand/40" style="opacity: 1; transform: none;">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-sora font-semibold text-ink">
+                    HTML5
+                  </h3>
+                  <span class="shrink-0 font-mono text-[10px] tracking-wide px-2.5 py-1 rounded-full border bg-brand/15 text-brand-2 border-brand/30">Uso em projetos</span>
+                </div>
+                <p class="mt-2.5 text-sm text-mute leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity duration-200">
+                  Estrutura semântica e acessível das páginas.
+                </p>
+              </div>
+              <div tabindex="0" title="Layouts, animações e organização visual." data-testid="tech-chip-css3" class="group p-5 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40 focus-visible:border-brand/40" style="opacity: 1; transform: none;">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-sora font-semibold text-ink">
+                    CSS3
+                  </h3>
+                  <span class="shrink-0 font-mono text-[10px] tracking-wide px-2.5 py-1 rounded-full border bg-brand/15 text-brand-2 border-brand/30">Uso em projetos</span>
+                </div>
+                <p class="mt-2.5 text-sm text-mute leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity duration-200">
+                  Layouts, animações e organização visual.
+                </p>
+              </div>
+              <div tabindex="0" title="Interações, lógica e manipulação da interface." data-testid="tech-chip-javascript" class="group p-5 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40 focus-visible:border-brand/40" style="opacity: 1; transform: none;">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-sora font-semibold text-ink">
+                    JavaScript
+                  </h3>
+                  <span class="shrink-0 font-mono text-[10px] tracking-wide px-2.5 py-1 rounded-full border bg-brand/10 text-brand-3 border-brand/20">Conhecimento prático</span>
+                </div>
+                <p class="mt-2.5 text-sm text-mute leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity duration-200">
+                  Interações, lógica e manipulação da interface.
+                </p>
+              </div>
+              <div tabindex="0" title="Estilização rápida e consistente com utilitários." data-testid="tech-chip-tailwind-css" class="group p-5 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40 focus-visible:border-brand/40" style="opacity: 1; transform: none;">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-sora font-semibold text-ink">
+                    Tailwind CSS
+                  </h3>
+                  <span class="shrink-0 font-mono text-[10px] tracking-wide px-2.5 py-1 rounded-full border bg-brand/10 text-brand-3 border-brand/20">Conhecimento prático</span>
+                </div>
+                <p class="mt-2.5 text-sm text-mute leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity duration-200">
+                  Estilização rápida e consistente com utilitários.
+                </p>
+              </div>
+              <div tabindex="0" title="Interfaces adaptadas para celular, tablet e desktop." data-testid="tech-chip-design-responsivo" class="group p-5 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40 focus-visible:border-brand/40" style="opacity: 1; transform: none;">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-sora font-semibold text-ink">
+                    Design responsivo
+                  </h3>
+                  <span class="shrink-0 font-mono text-[10px] tracking-wide px-2.5 py-1 rounded-full border bg-brand/15 text-brand-2 border-brand/30">Uso em projetos</span>
+                </div>
+                <p class="mt-2.5 text-sm text-mute leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity duration-200">
+                  Interfaces adaptadas para celular, tablet e desktop.
+                </p>
+              </div>
+              <div tabindex="0" title="Blocos de interface padronizados e reaproveitáveis." data-testid="tech-chip-componentes-reutiliz-veis" class="group p-5 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40 focus-visible:border-brand/40" style="opacity: 1; transform: none;">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-sora font-semibold text-ink">
+                    Componentes reutilizáveis
+                  </h3>
+                  <span class="shrink-0 font-mono text-[10px] tracking-wide px-2.5 py-1 rounded-full border bg-brand/10 text-brand-3 border-brand/20">Conhecimento prático</span>
+                </div>
+                <p class="mt-2.5 text-sm text-mute leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity duration-200">
+                  Blocos de interface padronizados e reaproveitáveis.
+                </p>
+              </div>
+              <div tabindex="0" title="Atualização dinâmica do conteúdo da página." data-testid="tech-chip-manipula-o-do-dom" class="group p-5 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40 focus-visible:border-brand/40" style="opacity: 1; transform: none;">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-sora font-semibold text-ink">
+                    Manipulação do DOM
+                  </h3>
+                  <span class="shrink-0 font-mono text-[10px] tracking-wide px-2.5 py-1 rounded-full border bg-brand/10 text-brand-3 border-brand/20">Conhecimento prático</span>
+                </div>
+                <p class="mt-2.5 text-sm text-mute leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity duration-200">
+                  Atualização dinâmica do conteúdo da página.
+                </p>
+              </div>
+              <div tabindex="0" title="Navegação por teclado, contraste e semântica." data-testid="tech-chip-acessibilidade-b-sica" class="group p-5 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40 focus-visible:border-brand/40" style="opacity: 1; transform: none;">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-sora font-semibold text-ink">
+                    Acessibilidade básica
+                  </h3>
+                  <span class="shrink-0 font-mono text-[10px] tracking-wide px-2.5 py-1 rounded-full border bg-lime/10 text-lime border-lime/25">Em desenvolvimento</span>
+                </div>
+                <p class="mt-2.5 text-sm text-mute leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity duration-200">
+                  Navegação por teclado, contraste e semântica.
+                </p>
+              </div>
+              <div tabindex="0" title="Hierarquia visual e experiência do usuário." data-testid="tech-chip-ui-ux" class="group p-5 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40 focus-visible:border-brand/40" style="opacity: 1; transform: none;">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-sora font-semibold text-ink">
+                    UI/UX
+                  </h3>
+                  <span class="shrink-0 font-mono text-[10px] tracking-wide px-2.5 py-1 rounded-full border bg-lime/10 text-lime border-lime/25">Em desenvolvimento</span>
+                </div>
+                <p class="mt-2.5 text-sm text-mute leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity duration-200">
+                  Hierarquia visual e experiência do usuário.
+                </p>
+              </div>
+            </div>
+            <div class="" style="opacity: 1; transform: none;">
+              <p class="mt-8 font-mono text-xs text-mute">
+                Níveis descritivos em vez de porcentagens — tecnologias em aprendizado nunca aparecem como dominadas.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section id="projetos" class="py-24 md:py-32" data-testid="projects-section">
+          <div class="max-w-6xl mx-auto px-5 md:px-8">
+            <div class="mb-12 md:mb-16 max-w-3xl" data-testid="projects-heading">
+              <div class="" style="opacity: 1; transform: none;">
+                <div class="flex items-baseline gap-4 mb-5">
+                  <span class="font-mono text-sm text-brand-2 tracking-widest">03</span><span class="h-px flex-1 max-w-16 bg-line" aria-hidden="true"></span><span class="font-mono text-xs uppercase tracking-[0.25em] text-mute">Projetos</span>
+                </div>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <h2 class="font-sora font-bold text-3xl sm:text-4xl lg:text-5xl leading-[1.1] tracking-tight text-ink">
+                  Projetos que transformaram aprendizado em prática
+                </h2>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <p class="mt-5 text-base md:text-lg text-mute leading-relaxed">
+                  Uma seleção de projetos em que apliquei desenvolvimento, organização visual e resolução de problemas reais.
+                </p>
+              </div>
+            </div>
+            <div class="" style="opacity: 1; transform: none;">
+              <div class="flex flex-wrap gap-2 mb-12" role="group" aria-label="Filtros de projetos">
+                <button data-testid="filter-todos" aria-pressed="true" class="px-4 py-2 rounded-full text-sm font-medium border transition-colors duration-200 bg-brand text-base border-brand">
+                  Todos
+                </button>
+                <button data-testid="filter-frontend" aria-pressed="false" class="px-4 py-2 rounded-full text-sm font-medium border transition-colors duration-200 text-mute border-line hover:text-ink hover:border-brand/40">
+                  Front-end
+                </button>
+                <button data-testid="filter-php-mysql" aria-pressed="false" class="px-4 py-2 rounded-full text-sm font-medium border transition-colors duration-200 text-mute border-line hover:text-ink hover:border-brand/40">
+                  PHP e MySQL
+                </button>
+                <button data-testid="filter-landing" aria-pressed="false" class="px-4 py-2 rounded-full text-sm font-medium border transition-colors duration-200 text-mute border-line hover:text-ink hover:border-brand/40">
+                  Landing pages
+                </button>
+                <button data-testid="filter-sistemas" aria-pressed="false" class="px-4 py-2 rounded-full text-sm font-medium border transition-colors duration-200 text-mute border-line hover:text-ink hover:border-brand/40">
+                  Sistemas
+                </button>
+                <button data-testid="filter-academicos" aria-pressed="false" class="px-4 py-2 rounded-full text-sm font-medium border transition-colors duration-200 text-mute border-line hover:text-ink hover:border-brand/40">
+                  Acadêmicos
+                </button>
+                <button data-testid="filter-pessoais" aria-pressed="false" class="px-4 py-2 rounded-full text-sm font-medium border transition-colors duration-200 text-mute border-line hover:text-ink hover:border-brand/40">
+                  Pessoais
+                </button>
+              </div>
+            </div>
+            <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6" style="transform: none; transform-origin: 50% 50% 0px;">
+              <div style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;">
+                <div class="h-full" style="opacity: 1; transform: none;">
+                  <article data-testid="project-card-explora-lavrinhas" class="group h-full flex flex-col rounded-3xl bg-surface border border-line overflow-hidden transition-[border-color,box-shadow] duration-300 hover:border-brand/40 hover:shadow-[0_20px_60px_-24px_var(--glow)]" style="transform: none;">
+                    <div class="relative overflow-hidden aspect-[16/10]">
+                      <img alt="Imagem provisória do projeto Explora Lavrinhas" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.05]" src="assets/images/explora-lavrinhas.png">
+                      <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent" aria-hidden="true">
+                      </div>
+                      <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-brand text-base font-semibold">Sistema web</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-base/70 border border-line text-brand-3">Projeto acadêmico • TCC</span>
+                      </div>
+                    </div>
+                    <div class="flex-1 flex flex-col p-6 md:p-7">
+                      <div class="project-meta-row flex items-center gap-4 font-mono text-[11px] text-mute mb-3">
+                        <span class="inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg> 2026</span><span class="inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-activity" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path></svg> Concluído</span><span class="hidden sm:inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg> Projeto desenvolvido em equipe</span>
+                      </div>
+                      <h3 class="font-sora font-bold text-xl text-ink leading-snug">
+                        Explora Lavrinhas
+                      </h3>
+                      <p class="mt-3 text-sm text-mute leading-relaxed">
+                        Guia turístico e gastronômico digital criado como trabalho de conclusão de curso, reunindo pontos turísticos, estabelecimentos e experiências locais de Lavrinhas em um ambiente organizado e acessível.
+                      </p>
+                      <div class="mt-4 flex flex-wrap gap-1.5">
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">HTML</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">CSS</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">JavaScript</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">PHP</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">MySQL</span>
+                      </div>
+                      <div class="mt-auto pt-6 flex flex-wrap items-center gap-2">
+                        <button data-testid="project-demo-explora-lavrinhas" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-brand text-base text-sm font-semibold hover:bg-brand-2 transition-colors duration-200">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> Visualizar demo
+                        </button>
+                        <button data-testid="project-open-explora-lavrinhas" class="group/link inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line text-sm font-medium text-ink hover:border-brand/50 hover:text-brand-2 transition-colors duration-200">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link transition-transform duration-200 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" aria-hidden="true"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>Abrir projeto
+                        </button>
+                        <button data-testid="project-github-explora-lavrinhas" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line text-sm font-medium text-ink hover:border-brand/50 hover:text-brand-2 transition-colors duration-200">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> GitHub
+                        </button>
+                        <button data-testid="project-details-explora-lavrinhas" aria-expanded="false" class="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-brand-2 hover:text-brand-3 transition-colors duration-200">
+                          Ver detalhes<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down transition-transform duration-300" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;">
+                <div class="h-full" style="opacity: 1; transform: none;">
+                  <article data-testid="project-card-livrume" class="group h-full flex flex-col rounded-3xl bg-surface border border-line overflow-hidden transition-[border-color,box-shadow] duration-300 hover:border-brand/40 hover:shadow-[0_20px_60px_-24px_var(--glow)]" style="transform: none;">
+                    <div class="relative overflow-hidden aspect-[16/10]">
+                      <img alt="Imagem provisória do projeto Livrume" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.05]" src="assets/images/livrume.png">
+                      <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent" aria-hidden="true">
+                      </div>
+                      <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-brand text-base font-semibold">Sistema web</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-base/70 border border-line text-brand-3">Projeto pessoal</span>
+                      </div>
+                    </div>
+                    <div class="flex-1 flex flex-col p-6 md:p-7">
+                      <div class="project-meta-row flex items-center gap-4 font-mono text-[11px] text-mute mb-3">
+                        <span class="inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg> 2026</span><span class="inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-activity" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path></svg> Concluído</span><span class="hidden sm:inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg> Projeto individual</span>
+                      </div>
+                      <h3 class="font-sora font-bold text-xl text-ink leading-snug">
+                        Livrume
+                      </h3>
+                      <p class="mt-3 text-sm text-mute leading-relaxed">
+                        Sistema para organizar livros de acordo com o status de leitura, permitindo acompanhar obras que a pessoa deseja ler, está lendo ou já concluiu.
+                      </p>
+                      <div class="mt-4 flex flex-wrap gap-1.5">
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">HTML</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">CSS</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">JavaScript</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">PHP</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">MySQL</span>
+                      </div>
+                      <div class="mt-auto pt-6 flex flex-wrap items-center gap-2">
+                        <button data-testid="project-demo-livrume" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-brand text-base text-sm font-semibold hover:bg-brand-2 transition-colors duration-200">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> Visualizar demo
+                        </button>
+                        <button data-testid="project-open-livrume" class="group/link inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line text-sm font-medium text-ink hover:border-brand/50 hover:text-brand-2 transition-colors duration-200">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link transition-transform duration-200 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" aria-hidden="true"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>Abrir projeto
+                        </button>
+                        <button data-testid="project-github-livrume" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line text-sm font-medium text-ink hover:border-brand/50 hover:text-brand-2 transition-colors duration-200">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> GitHub
+                        </button>
+                        <button data-testid="project-details-livrume" aria-expanded="false" class="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-brand-2 hover:text-brand-3 transition-colors duration-200">
+                          Ver detalhes<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down transition-transform duration-300" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;">
+                <div class="h-full" style="opacity: 1; transform: none;">
+                  <article data-testid="project-card-renas-landing-page" class="group h-full flex flex-col rounded-3xl bg-surface border border-line overflow-hidden transition-[border-color,box-shadow] duration-300 hover:border-brand/40 hover:shadow-[0_20px_60px_-24px_var(--glow)]">
+                    <div class="relative overflow-hidden aspect-[16/10]">
+                      <img alt="Imagem provisória do projeto Rena&#39;s Landing Page" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.05]" src="assets/images/renas.png">
+                      <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent" aria-hidden="true">
+                      </div>
+                      <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-brand text-base font-semibold">Landing page</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-base/70 border border-line text-brand-3">Projeto para estabelecimento real</span>
+                      </div>
+                    </div>
+                    <div class="flex-1 flex flex-col p-6 md:p-7">
+                      <div class="project-meta-row flex items-center gap-4 font-mono text-[11px] text-mute mb-3">
+                        <span class="inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg> 2026</span><span class="inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-activity" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path></svg> Concluído</span><span class="hidden sm:inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg> Projeto individual</span>
+                      </div>
+                      <h3 class="font-sora font-bold text-xl text-ink leading-snug">
+                        Rena's Landing Page
+                      </h3>
+                      <p class="mt-3 text-sm text-mute leading-relaxed">
+                        Landing page institucional desenvolvida para apresentar a história, o cardápio, o ambiente e as formas de contato de um restaurante local.
+                      </p>
+                      <div class="mt-4 flex flex-wrap gap-1.5">
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">HTML</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">CSS</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">JavaScript</span>
+                      </div>
+                      <div class="mt-auto pt-6 flex flex-wrap items-center gap-2">
+                        <button data-testid="project-demo-renas-landing-page" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-brand text-base text-sm font-semibold hover:bg-brand-2 transition-colors duration-200">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> Visualizar demo
+                        </button>
+                        <button data-testid="project-open-renas-landing-page" class="group/link inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line text-sm font-medium text-ink hover:border-brand/50 hover:text-brand-2 transition-colors duration-200">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link transition-transform duration-200 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" aria-hidden="true"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>Abrir projeto
+                        </button>
+                        <button data-testid="project-github-renas-landing-page" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line text-sm font-medium text-ink hover:border-brand/50 hover:text-brand-2 transition-colors duration-200">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> GitHub
+                        </button>
+                        <button data-testid="project-details-renas-landing-page" aria-expanded="false" class="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-brand-2 hover:text-brand-3 transition-colors duration-200">
+                          Ver detalhes<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down transition-transform duration-300" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="overflow-hidden py-10 border-y border-line mask-fade-x" aria-hidden="true" data-testid="editorial-marquee">
+          <div class="flex w-max animate-marquee gap-0 hover:[animation-play-state:paused]">
+            <span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Interfaces responsivas</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Experiência do usuário</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Componentes reutilizáveis</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Sistemas web</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Organização visual</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Front-end com propósito</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Interfaces responsivas</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Experiência do usuário</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Componentes reutilizáveis</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Sistemas web</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Organização visual</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span><span class="flex items-center gap-8 pr-8 whitespace-nowrap"><span class="font-sora font-semibold text-2xl md:text-3xl text-mute/70 tracking-tight">Front-end com propósito</span><span class="w-2 h-2 rounded-full bg-brand shrink-0"></span></span>
+          </div>
+        </div>
+        <section id="processo" class="py-24 md:py-32 bg-base2/40 border-y border-line" data-testid="process-section">
+          <div class="max-w-6xl mx-auto px-5 md:px-8">
+            <div class="mb-12 md:mb-16 max-w-3xl" data-testid="process-heading">
+              <div class="" style="opacity: 1; transform: none;">
+                <div class="flex items-baseline gap-4 mb-5">
+                  <span class="font-mono text-sm text-brand-2 tracking-widest">04</span><span class="h-px flex-1 max-w-16 bg-line" aria-hidden="true"></span><span class="font-mono text-xs uppercase tracking-[0.25em] text-mute">Processo</span>
+                </div>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <h2 class="font-sora font-bold text-3xl sm:text-4xl lg:text-5xl leading-[1.1] tracking-tight text-ink">
+                  Da ideia à experiência final
+                </h2>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <p class="mt-5 text-base md:text-lg text-mute leading-relaxed">
+                  A maneira como eu desenvolvo: método, organização e refinamento contínuo.
+                </p>
+              </div>
+            </div>
+            <div class="relative">
+              <div class="absolute left-[19px] md:left-1/2 top-0 bottom-0 w-px bg-line" aria-hidden="true">
+              </div>
+              <div class="absolute left-[19px] md:left-1/2 top-0 bottom-0 w-px bg-brand origin-top" aria-hidden="true" style="transform: scaleY(0);">
+              </div>
+              <div class="space-y-14 md:space-y-20">
+                <div class="relative md:grid md:grid-cols-2 md:gap-16 items-center" data-testid="process-step-1">
+                  <span class="absolute left-[11px] md:left-1/2 md:-translate-x-1/2 top-1 w-[17px] h-[17px] rounded-full bg-base border-2 border-brand shadow-[0_0_14px_var(--glow)]" aria-hidden="true"></span>
+                  <div class="pl-14 md:pl-0 md:pr-16 md:text-right" style="opacity: 1; transform: none;">
+                    <span class="font-mono text-sm text-brand-2 tracking-widest">0<span>1</span></span>
+                    <h3 class="mt-2 font-sora font-bold text-2xl text-ink">
+                      Entendimento
+                    </h3>
+                    <p class="mt-3 text-base text-mute leading-relaxed md:ml-auto max-w-md">
+                      Compreendo o objetivo, o público e o problema que precisa ser resolvido.
+                    </p>
+                  </div>
+                </div>
+                <div class="relative md:grid md:grid-cols-2 md:gap-16 items-center" data-testid="process-step-2">
+                  <span class="absolute left-[11px] md:left-1/2 md:-translate-x-1/2 top-1 w-[17px] h-[17px] rounded-full bg-base border-2 border-brand shadow-[0_0_14px_var(--glow)]" aria-hidden="true"></span>
+                  <div class="pl-14 md:pl-0 md:col-start-2 md:pl-16" style="opacity: 1; transform: none;">
+                    <span class="font-mono text-sm text-brand-2 tracking-widest">0<span>2</span></span>
+                    <h3 class="mt-2 font-sora font-bold text-2xl text-ink">
+                      Estrutura
+                    </h3>
+                    <p class="mt-3 text-base text-mute leading-relaxed  max-w-md">
+                      Organizo páginas, componentes, fluxos e prioridades antes de iniciar o desenvolvimento.
+                    </p>
+                  </div>
+                </div>
+                <div class="relative md:grid md:grid-cols-2 md:gap-16 items-center" data-testid="process-step-3">
+                  <span class="absolute left-[11px] md:left-1/2 md:-translate-x-1/2 top-1 w-[17px] h-[17px] rounded-full bg-base border-2 border-brand shadow-[0_0_14px_var(--glow)]" aria-hidden="true"></span>
+                  <div class="pl-14 md:pl-0 md:pr-16 md:text-right" style="opacity: 1; transform: none;">
+                    <span class="font-mono text-sm text-brand-2 tracking-widest">0<span>3</span></span>
+                    <h3 class="mt-2 font-sora font-bold text-2xl text-ink">
+                      Interface
+                    </h3>
+                    <p class="mt-3 text-base text-mute leading-relaxed md:ml-auto max-w-md">
+                      Crio uma identidade visual consistente, responsiva e fácil de utilizar.
+                    </p>
+                  </div>
+                </div>
+                <div class="relative md:grid md:grid-cols-2 md:gap-16 items-center" data-testid="process-step-4">
+                  <span class="absolute left-[11px] md:left-1/2 md:-translate-x-1/2 top-1 w-[17px] h-[17px] rounded-full bg-base border-2 border-brand shadow-[0_0_14px_var(--glow)]" aria-hidden="true"></span>
+                  <div class="pl-14 md:pl-0 md:col-start-2 md:pl-16" style="opacity: 1; transform: none;">
+                    <span class="font-mono text-sm text-brand-2 tracking-widest">0<span>4</span></span>
+                    <h3 class="mt-2 font-sora font-bold text-2xl text-ink">
+                      Desenvolvimento
+                    </h3>
+                    <p class="mt-3 text-base text-mute leading-relaxed  max-w-md">
+                      Transformo o planejamento em código organizado e funcionalidades reais.
+                    </p>
+                  </div>
+                </div>
+                <div class="relative md:grid md:grid-cols-2 md:gap-16 items-center" data-testid="process-step-5">
+                  <span class="absolute left-[11px] md:left-1/2 md:-translate-x-1/2 top-1 w-[17px] h-[17px] rounded-full bg-base border-2 border-brand shadow-[0_0_14px_var(--glow)]" aria-hidden="true"></span>
+                  <div class="pl-14 md:pl-0 md:pr-16 md:text-right" style="opacity: 1; transform: none;">
+                    <span class="font-mono text-sm text-brand-2 tracking-widest">0<span>5</span></span>
+                    <h3 class="mt-2 font-sora font-bold text-2xl text-ink">
+                      Testes e melhorias
+                    </h3>
+                    <p class="mt-3 text-base text-mute leading-relaxed md:ml-auto max-w-md">
+                      Analiso o comportamento em diferentes telas, corrijo problemas e refino a experiência.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="trajetoria" class="py-24 md:py-32" data-testid="journey-section">
+          <div class="max-w-6xl mx-auto px-5 md:px-8">
+            <div class="mb-12 md:mb-16 max-w-3xl" data-testid="journey-heading">
+              <div class="" style="opacity: 1; transform: none;">
+                <div class="flex items-baseline gap-4 mb-5">
+                  <span class="font-mono text-sm text-brand-2 tracking-widest">05</span><span class="h-px flex-1 max-w-16 bg-line" aria-hidden="true"></span><span class="font-mono text-xs uppercase tracking-[0.25em] text-mute">Trajetória</span>
+                </div>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <h2 class="font-sora font-bold text-3xl sm:text-4xl lg:text-5xl leading-[1.1] tracking-tight text-ink">
+                  Uma trajetória construída projeto por projeto
+                </h2>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <p class="mt-5 text-base md:text-lg text-mute leading-relaxed">
+                  Formação, marcos importantes e próximos objetivos — sem datas inventadas, tudo editável.
+                </p>
+              </div>
+            </div>
+            <div class="grid lg:grid-cols-12 gap-14">
+              <div class="lg:col-span-7">
+                <div class="relative pl-10">
+                  <div class="absolute left-[7px] top-1 bottom-1 w-px bg-line" aria-hidden="true">
+                  </div>
+                  <div class="space-y-10">
+                    <div class="" style="opacity: 1; transform: none;">
+                      <div class="relative" data-testid="timeline-item-0">
+                        <span class="absolute -left-10 top-1.5 w-[15px] h-[15px] rounded-full bg-base border-2 border-brand shadow-[0_0_12px_var(--glow)]" aria-hidden="true"></span><span class="font-mono text-xs text-brand-2 tracking-wider">2023</span>
+                        <h3 class="mt-1.5 font-sora font-semibold text-lg text-ink leading-snug">
+                          Início dos estudos em desenvolvimento
+                        </h3>
+                        <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                          Primeiros contatos com HTML, CSS e lógica de programação.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="" style="opacity: 1; transform: none;">
+                      <div class="relative" data-testid="timeline-item-1">
+                        <span class="absolute -left-10 top-1.5 w-[15px] h-[15px] rounded-full bg-base border-2 border-brand shadow-[0_0_12px_var(--glow)]" aria-hidden="true"></span><span class="font-mono text-xs text-brand-2 tracking-wider">2024-2026</span>
+                        <h3 class="mt-1.5 font-sora font-semibold text-lg text-ink leading-snug">
+                          Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas
+                        </h3>
+                        <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                          Formação voltada para desenvolvimento web, programação, banco de dados, análise de sistemas e criação de projetos.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="" style="opacity: 1; transform: none;">
+                      <div class="relative" data-testid="timeline-item-2">
+                        <span class="absolute -left-10 top-1.5 w-[15px] h-[15px] rounded-full bg-base border-2 border-brand shadow-[0_0_12px_var(--glow)]" aria-hidden="true"></span><span class="font-mono text-xs text-brand-2 tracking-wider">2024</span>
+                        <h3 class="mt-1.5 font-sora font-semibold text-lg text-ink leading-snug">
+                          Primeiros projetos práticos
+                        </h3>
+                        <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                          Landing pages responsivas e primeiros sistemas com banco de dados.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="" style="opacity: 1; transform: none;">
+                      <div class="relative" data-testid="timeline-item-3">
+                        <span class="absolute -left-10 top-1.5 w-[15px] h-[15px] rounded-full bg-base border-2 border-brand shadow-[0_0_12px_var(--glow)]" aria-hidden="true"></span><span class="font-mono text-xs text-brand-2 tracking-wider">2026</span>
+                        <h3 class="mt-1.5 font-sora font-semibold text-lg text-ink leading-snug">
+                          TCC — Explora Lavrinhas
+                        </h3>
+                        <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                          Desenvolvimento em equipe do guia turístico e gastronômico digital.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="" style="opacity: 1; transform: none;">
+                      <div class="relative" data-testid="timeline-item-4">
+                        <span class="absolute -left-10 top-1.5 w-[15px] h-[15px] rounded-full bg-base border-2 border-brand shadow-[0_0_12px_var(--glow)]" aria-hidden="true"></span><span class="font-mono text-xs text-brand-2 tracking-wider">2026</span>
+                        <h3 class="mt-1.5 font-sora font-semibold text-lg text-ink leading-snug">
+                          Projeto para estabelecimento real
+                        </h3>
+                        <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                          Landing page institucional publicada para um restaurante local.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="" style="opacity: 1; transform: none;">
+                      <div class="relative" data-testid="timeline-item-5">
+                        <span class="absolute -left-10 top-1.5 w-[15px] h-[15px] rounded-full bg-base border-2 border-brand shadow-[0_0_12px_var(--glow)]" aria-hidden="true"></span><span class="font-mono text-xs text-brand-2 tracking-wider">Próximos objetivos</span>
+                        <h3 class="mt-1.5 font-sora font-semibold text-lg text-ink leading-snug">
+                          Estágio e aprofundamento em React
+                        </h3>
+                        <p class="mt-1.5 text-sm text-mute leading-relaxed">
+                          Buscar a primeira oportunidade profissional e evoluir no ecossistema front-end moderno.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="lg:col-span-5 space-y-6">
+                <div class="" style="opacity: 1; transform: none;">
+                  <div class="p-7 rounded-3xl bg-surface border border-line" data-testid="formation-card">
+                    <div class="flex items-center gap-3 mb-5">
+                      <span class="p-2.5 rounded-xl bg-elev border border-line text-brand-2"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></span>
+                      <h3 class="font-sora font-bold text-lg text-ink">
+                        Formação
+                      </h3>
+                    </div>
+                    <p class="font-sora font-semibold text-ink leading-snug">
+                      Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas
+                    </p>
+                    <p class="mt-2 font-mono text-xs text-mute">
+                      <span>ETEC José Sant'Ana de Castro</span> • <span>2024-2026</span>
+                    </p>
+                    <p class="mt-4 text-sm text-mute leading-relaxed">
+                      Formação voltada para desenvolvimento web, programação, banco de dados, análise de sistemas e criação de projetos.
+                    </p>
+                    <div class="mt-5 flex flex-wrap gap-1.5">
+                      <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">Desenvolvimento web</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">Programação</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">Banco de dados</span><span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-elev border border-line text-brand-3">Análise de sistemas</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <div class="p-7 rounded-3xl bg-surface border border-dashed border-line hidden" data-testid="certificates-card">
+                    <div class="flex items-center gap-3 mb-5">
+                      <span class="p-2.5 rounded-xl bg-elev border border-line text-brand-2"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg></span>
+                      <h3 class="font-sora font-bold text-lg text-ink">
+                        Certificações
+                      </h3>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-base2/60 border border-line">
+                      <p class="font-sora font-semibold text-ink">
+                        [ADICIONAR CERTIFICADO]
+                      </p>
+                      <p class="mt-1.5 font-mono text-xs text-mute">
+                        <span>[INSERIR INSTITUIÇÃO EMISSORA]</span> • <span>[INSERIR DATA]</span>
+                      </p>
+                      <p class="mt-3 text-sm text-mute leading-relaxed">
+                        Espaço reservado para certificados de cursos, eventos e competições.
+                      </p>
+                      <button data-testid="certificate-link-0" class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-mute hover:text-brand-2 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link" aria-hidden="true"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> Ver certificado
+                      </button>
+                    </div>
+                    <p class="mt-4 font-mono text-[11px] text-mute leading-relaxed">
+                      Documentos nunca expõem dados pessoais como CPF ou códigos privados.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="agora" class="py-24 md:py-32 bg-base2/40 border-y border-line" data-testid="currently-section">
+          <div class="max-w-6xl mx-auto px-5 md:px-8">
+            <div class="mb-12 md:mb-16 max-w-3xl" data-testid="currently-heading">
+              <div class="" style="opacity: 1; transform: none;">
+                <div class="flex items-baseline gap-4 mb-5">
+                  <span class="font-mono text-sm text-brand-2 tracking-widest">06</span><span class="h-px flex-1 max-w-16 bg-line" aria-hidden="true"></span><span class="font-mono text-xs uppercase tracking-[0.25em] text-mute">Atualmente</span>
+                </div>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <h2 class="font-sora font-bold text-3xl sm:text-4xl lg:text-5xl leading-[1.1] tracking-tight text-ink">
+                  No que estou trabalhando agora
+                </h2>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <p class="mt-5 text-base md:text-lg text-mute leading-relaxed">
+                  Um retrato vivo do momento: o que estou estudando, praticando e onde quero chegar.
+                </p>
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div class="h-full" style="opacity: 1; transform: none;">
+                <div data-testid="currently-card-0" class="h-full p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                  <span class="inline-block font-mono text-[10px] tracking-widest uppercase px-2.5 py-1 rounded-full border bg-brand/15 text-brand-2 border-brand/30">Estudando</span>
+                  <h3 class="mt-4 font-sora font-semibold text-ink leading-snug">
+                    JavaScript avançado e React
+                  </h3>
+                  <p class="mt-2 text-sm text-mute leading-relaxed">
+                    Aprofundando fundamentos modernos do ecossistema front-end.
+                  </p>
+                </div>
+              </div>
+              <div class="h-full" style="opacity: 1; transform: none;">
+                <div data-testid="currently-card-1" class="h-full p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                  <span class="inline-block font-mono text-[10px] tracking-widest uppercase px-2.5 py-1 rounded-full border bg-brand/10 text-brand-3 border-brand/20">Praticando</span>
+                  <h3 class="mt-4 font-sora font-semibold text-ink leading-snug">
+                    Consumo de APIs
+                  </h3>
+                  <p class="mt-2 text-sm text-mute leading-relaxed">
+                    Integrando dados externos em pequenos projetos de estudo.
+                  </p>
+                </div>
+              </div>
+              <div class="h-full" style="opacity: 1; transform: none;">
+                <div data-testid="currently-card-2" class="h-full p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                  <span class="inline-block font-mono text-[10px] tracking-widest uppercase px-2.5 py-1 rounded-full border bg-elev text-brand-3 border-line">Aplicando em projeto</span>
+                  <h3 class="mt-4 font-sora font-semibold text-ink leading-snug">
+                    Melhorias na Biblioteca Pessoal
+                  </h3>
+                  <p class="mt-2 text-sm text-mute leading-relaxed">
+                    Refinando interface, filtros e experiência do sistema.
+                  </p>
+                </div>
+              </div>
+              <div class="h-full" style="opacity: 1; transform: none;">
+                <div data-testid="currently-card-3" class="h-full p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                  <span class="inline-block font-mono text-[10px] tracking-widest uppercase px-2.5 py-1 rounded-full border bg-lime/10 text-lime border-lime/25">Próximo objetivo</span>
+                  <h3 class="mt-4 font-sora font-semibold text-ink leading-snug">
+                    Primeira oportunidade de estágio
+                  </h3>
+                  <p class="mt-2 text-sm text-mute leading-relaxed">
+                    Aplicar o que aprendi em um ambiente profissional real.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="github" class="py-24 md:py-32" data-testid="github-section">
+          <div class="max-w-6xl mx-auto px-5 md:px-8">
+            <div class="mb-12 md:mb-16 max-w-3xl" data-testid="github-heading">
+              <div class="" style="opacity: 1; transform: none;">
+                <div class="flex items-baseline gap-4 mb-5">
+                  <span class="font-mono text-sm text-brand-2 tracking-widest">07</span><span class="h-px flex-1 max-w-16 bg-line" aria-hidden="true"></span><span class="font-mono text-xs uppercase tracking-[0.25em] text-mute">GitHub</span>
+                </div>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <h2 class="font-sora font-bold text-3xl sm:text-4xl lg:text-5xl leading-[1.1] tracking-tight text-ink">
+                  Código aberto, evolução pública
+                </h2>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <p class="mt-5 text-base md:text-lg text-mute leading-relaxed">
+                  Repositórios dos projetos apresentados — as estatísticas do perfil serão carregadas da API quando o usuário for configurado.
+                </p>
+              </div>
+            </div>
+            <div class="grid lg:grid-cols-12 gap-6">
+              <div class="lg:col-span-4" style="opacity: 1; transform: none;">
+                <div class="h-full p-7 rounded-3xl bg-surface border border-line flex flex-col" data-testid="github-profile-card">
+                  <span class="p-3.5 rounded-2xl bg-elev border border-line text-brand-2 w-fit"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></span>
+                  <h3 class="mt-5 font-sora font-bold text-lg text-ink">
+                    @EvelynVareiro
+                  </h3>
+                  <p class="mt-1 font-mono text-xs text-mute">
+                    https://github.com/EvelynVareiro
+                  </p>
+                  <p class="mt-4 text-sm text-mute leading-relaxed flex-1">
+                    Desenvolvedora web em formação — projetos acadêmicos, pessoais e estudos do ecossistema front-end.
+                  </p>
+                  <button data-testid="github-profile-button" class="group mt-6 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-line text-sm font-semibold text-ink hover:border-brand/50 hover:text-brand-2 transition-colors duration-200">
+                    Acessar perfil completo<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+                  </button>
+                </div>
+              </div>
+              <div class="lg:col-span-8 grid sm:grid-cols-2 gap-4">
+                <div class="" style="opacity: 1; transform: none;">
+                  <button data-testid="github-repo-explora-lavrinhas" class="group w-full text-left p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                    <div class="flex items-center gap-2.5 text-brand-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-git2 lucide-folder-git-2" aria-hidden="true"><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"></path><circle cx="13" cy="12" r="2"></circle><path d="M18 19c-2.8 0-5-2.2-5-5v8"></path><circle cx="20" cy="19" r="2"></circle></svg><span class="font-mono text-xs">explora-lavrinhas</span>
+                    </div>
+                    <h3 class="mt-3 font-sora font-semibold text-ink group-hover:text-brand-2 transition-colors duration-200">
+                      Explora Lavrinhas
+                    </h3>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                      <span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-elev border border-line text-mute">HTML</span><span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-elev border border-line text-mute">Tailwind CSS</span><span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-elev border border-line text-mute">JavaScript</span>
+                    </div>
+                  </button>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <button data-testid="github-repo-livrume" class="group w-full text-left p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                    <div class="flex items-center gap-2.5 text-brand-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-git2 lucide-folder-git-2" aria-hidden="true"><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"></path><circle cx="13" cy="12" r="2"></circle><path d="M18 19c-2.8 0-5-2.2-5-5v8"></path><circle cx="20" cy="19" r="2"></circle></svg><span class="font-mono text-xs">livrume</span>
+                    </div>
+                    <h3 class="mt-3 font-sora font-semibold text-ink group-hover:text-brand-2 transition-colors duration-200">
+                      Livrume
+                    </h3>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                      <span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-elev border border-line text-mute">HTML</span><span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-elev border border-line text-mute">Tailwind CSS</span><span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-elev border border-line text-mute">JavaScript</span>
+                    </div>
+                  </button>
+                </div>
+                <div class="" style="opacity: 1; transform: none;">
+                  <button data-testid="github-repo-renas-landing-page" class="group w-full text-left p-6 rounded-2xl bg-surface border border-line transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-brand/40">
+                    <div class="flex items-center gap-2.5 text-brand-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-git2 lucide-folder-git-2" aria-hidden="true"><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"></path><circle cx="13" cy="12" r="2"></circle><path d="M18 19c-2.8 0-5-2.2-5-5v8"></path><circle cx="20" cy="19" r="2"></circle></svg><span class="font-mono text-xs">renas-landing-page</span>
+                    </div>
+                    <h3 class="mt-3 font-sora font-semibold text-ink group-hover:text-brand-2 transition-colors duration-200">
+                      Rena's Landing Page
+                    </h3>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                      <span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-elev border border-line text-mute">HTML</span><span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-elev border border-line text-mute">Tailwind CSS</span><span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-elev border border-line text-mute">JavaScript</span>
+                    </div>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="contato" class="py-24 md:py-32 bg-base2/40 border-t border-line" data-testid="contact-section">
+          <div class="max-w-6xl mx-auto px-5 md:px-8">
+            <div class="mb-12 md:mb-16 max-w-3xl" data-testid="contact-heading">
+              <div class="" style="opacity: 1; transform: none;">
+                <div class="flex items-baseline gap-4 mb-5">
+                  <span class="font-mono text-sm text-brand-2 tracking-widest">08</span><span class="h-px flex-1 max-w-16 bg-line" aria-hidden="true"></span><span class="font-mono text-xs uppercase tracking-[0.25em] text-mute">Contato</span>
+                </div>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <h2 class="font-sora font-bold text-3xl sm:text-4xl lg:text-5xl leading-[1.1] tracking-tight text-ink">
+                  Vamos construir algo interessante?
+                </h2>
+              </div>
+              <div class="" style="opacity: 1; transform: none;">
+                <p class="mt-5 text-base md:text-lg text-mute leading-relaxed">
+                  Estou aberta a conhecer oportunidades, participar de novos projetos e continuar evoluindo na área de desenvolvimento web.
+                </p>
+              </div>
+            </div>
+            <div class="grid lg:grid-cols-12 gap-10">
+              <div class="lg:col-span-5" style="opacity: 1; transform: none;">
+                <div class="space-y-3">
+                  <div class="flex items-center gap-2 p-4 rounded-2xl bg-surface border border-line">
+                    <span class="p-2.5 rounded-xl bg-elev border border-line text-brand-2 shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg></span>
+                    <div class="min-w-0 flex-1">
+                      <p class="text-xs text-mute">
+                        E-mail
+                      </p>
+                      <p class="font-mono text-sm text-ink truncate" data-testid="contact-email-text">
+                        evelynvareiro09@gmail.com
+                      </p>
+                    </div>
+                    <button data-testid="contact-copy-email" aria-label="Copiar e-mail" class="p-2.5 rounded-xl border border-line text-mute hover:text-brand-2 hover:border-brand/40 transition-colors duration-200">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>
+                    </button>
+                  </div>
+                  <button data-testid="contact-linkedin" class="w-full flex items-center gap-2 p-4 rounded-2xl bg-surface border border-line hover:border-brand/40 transition-colors duration-200 text-left">
+                    <span class="p-2.5 rounded-xl bg-elev border border-line text-brand-2 shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></span>
+                    <div>
+                      <p class="text-xs text-mute">
+                        LinkedIn
+                      </p>
+                      <p class="text-sm text-ink font-medium">
+                        Conectar profissionalmente
+                      </p>
+                    </div>
+                  </button>
+                  <button data-testid="contact-github" class="w-full flex items-center gap-2 p-4 rounded-2xl bg-surface border border-line hover:border-brand/40 transition-colors duration-200 text-left">
+                    <span class="p-2.5 rounded-xl bg-elev border border-line text-brand-2 shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></span>
+                    <div>
+                      <p class="text-xs text-mute">
+                        GitHub
+                      </p>
+                      <p class="text-sm text-ink font-medium">
+                        Explorar repositórios
+                      </p>
+                    </div>
+                  </button>
+                </div>
+              </div>
+              <div class="lg:col-span-7" style="opacity: 1; transform: none;">
+                <div class="p-7 md:p-8 rounded-3xl bg-surface border border-line">
+                  <form novalidate="" class="space-y-5" data-testid="contact-form" style="opacity: 1;">
+                    <div class="grid sm:grid-cols-2 gap-5">
+                      <div>
+                        <label for="contact-name" class="block text-sm font-medium text-ink mb-2">Nome</label><input id="contact-name" name="name" autocomplete="name" data-testid="contact-name-input" aria-invalid="false" class="w-full px-4 py-3 rounded-xl bg-base border border-line text-ink placeholder:text-mute/60 text-sm transition-[border-color] duration-200 focus:border-brand/60 focus:outline-none" placeholder="Seu nome" type="text" value="">
+                      </div>
+                      <div>
+                        <label for="contact-email" class="block text-sm font-medium text-ink mb-2">E-mail</label><input id="contact-email" name="email" autocomplete="email" data-testid="contact-email-input" aria-invalid="false" class="w-full px-4 py-3 rounded-xl bg-base border border-line text-ink placeholder:text-mute/60 text-sm transition-[border-color] duration-200 focus:border-brand/60 focus:outline-none" placeholder="voce@exemplo.com" type="email" value="">
+                      </div>
+                    </div>
+                    <div>
+                      <label for="contact-subject" class="block text-sm font-medium text-ink mb-2">Assunto</label><input id="contact-subject" name="subject" data-testid="contact-subject-input" aria-invalid="false" class="w-full px-4 py-3 rounded-xl bg-base border border-line text-ink placeholder:text-mute/60 text-sm transition-[border-color] duration-200 focus:border-brand/60 focus:outline-none" placeholder="Sobre o que vamos conversar?" type="text" value="">
+                    </div>
+                    <div>
+                      <label for="contact-message" class="block text-sm font-medium text-ink mb-2">Mensagem</label><textarea id="contact-message" name="message" data-testid="contact-message-input" rows="5" aria-invalid="false" class="w-full px-4 py-3 rounded-xl bg-base border border-line text-ink placeholder:text-mute/60 text-sm resize-none transition-[border-color] duration-200 focus:border-brand/60 focus:outline-none" placeholder="Conte um pouco sobre o projeto ou oportunidade…"></textarea>
+                    </div>
+                    <button type="submit" data-testid="contact-submit-button" class="group inline-flex items-center justify-center gap-2.5 w-full sm:w-auto px-8 py-3.5 rounded-full bg-brand text-base font-semibold hover:bg-brand-2 disabled:opacity-60 disabled:cursor-not-allowed transition-colors duration-200">
+                      Enviar mensagem<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="border-t border-line" data-testid="site-footer">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 py-14">
+          <div class="flex flex-col md:flex-row md:items-start justify-between gap-10">
+            <div>
+              <span class="font-sora font-bold text-2xl text-ink">Evelyn Vareiro<span class="text-lime">.</span></span>
+              <p class="mt-3 max-w-xs text-sm text-mute leading-relaxed">
+                Projetado e desenvolvido com atenção aos detalhes por Evelyn Vareiro.
+              </p>
+              <div class="mt-5 flex gap-2">
+                <button data-testid="footer-github" aria-label="GitHub" class="p-2.5 rounded-full border border-line text-mute hover:text-brand-2 hover:border-brand/40 transition-colors duration-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                </button>
+                <button data-testid="footer-linkedin" aria-label="LinkedIn" class="p-2.5 rounded-full border border-line text-mute hover:text-brand-2 hover:border-brand/40 transition-colors duration-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </button>
+                <button data-testid="footer-email" aria-label="E-mail" class="p-2.5 rounded-full border border-line text-mute hover:text-brand-2 hover:border-brand/40 transition-colors duration-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+                </button>
+              </div>
+            </div>
+            <nav aria-label="Navegação do rodapé" class="grid grid-cols-2 gap-x-12 gap-y-3">
+              <button data-testid="footer-nav-inicio" class="text-left text-sm text-mute hover:text-brand-2 transition-colors duration-200">
+                Início
+              </button>
+              <button data-testid="footer-nav-sobre" class="text-left text-sm text-mute hover:text-brand-2 transition-colors duration-200">
+                Sobre
+              </button>
+              <button data-testid="footer-nav-tecnologias" class="text-left text-sm text-mute hover:text-brand-2 transition-colors duration-200">
+                Tecnologias
+              </button>
+              <button data-testid="footer-nav-projetos" class="text-left text-sm text-mute hover:text-brand-2 transition-colors duration-200">
+                Projetos
+              </button>
+              <button data-testid="footer-nav-trajetoria" class="text-left text-sm text-mute hover:text-brand-2 transition-colors duration-200">
+                Trajetória
+              </button>
+              <button data-testid="footer-nav-contato" class="text-left text-sm text-mute hover:text-brand-2 transition-colors duration-200">
+                Contato
+              </button>
+            </nav>
+            <button data-testid="back-to-top-button" aria-label="Voltar ao topo" class="group self-start p-3.5 rounded-full border border-line text-mute hover:text-brand-2 hover:border-brand/40 transition-colors duration-200">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up transition-transform duration-200 group-hover:-translate-y-0.5" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
+            </button>
+          </div>
+          <div class="mt-12 pt-7 border-t border-line flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+            <p class="font-mono text-xs text-mute">
+              © <span>2026</span> Evelyn Vareiro — Todos os direitos reservados.
+            </p>
+            <p class="font-mono text-xs text-mute">
+              Desenvolvimento web com propósito, organização e atenção aos detalhes.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
